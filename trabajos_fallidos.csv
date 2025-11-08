@@ -1,0 +1,737 @@
+url,centro,carrera,motivo
+https://upcommons.upc.edu/entities/publication/c5a87682-047c-47be-a1c1-cc61ee7d2886,Centre de Formació Interdisciplinària Superior,Grau en Ciència i Enginyeria de Dades + Grau en Matemàtiques,"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/c5a87682-047c-47be-a1c1-cc61ee7d2886
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/c5a87682-047c-47be-a1c1-cc61ee7d2886"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/a8c6eb8d-41dd-402b-ace3-3640fa15ba3f,Centre de Formació Interdisciplinària Superior,Grau en Ciència i Enginyeria de Dades + Grau en Enginyeria Física,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/123dfa54-ed5e-44bf-a6c8-2be6eff91829,Centre de Formació Interdisciplinària Superior,Grau en Ciència i Enginyeria de Dades + Grau en Matemàtiques,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/123dfa54-ed5e-44bf-a6c8-2be6eff91829"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/92c38b8c-b2d9-418f-8fc9-360b78db6ab6,Centre de Formació Interdisciplinària Superior,Grau en Enginyeria en Tecnologies Aeroespacials + Grau en Enginyeria Física,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/92c38b8c-b2d9-418f-8fc9-360b78db6ab6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/18b48d56-453a-455b-b1ce-4dd3269362e1,Centre de Formació Interdisciplinària Superior,Grau en Enginyeria en Tecnologies Aeroespacials + Grau en Matemàtiques,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/ca4e5869-0a76-4249-aacd-50c5059ea407,Escola d'Enginyeria Agroalimentària i de Biosistemes de Barcelona,"E. T. Agrícola, especialitat en Hortofructicultura i Jardineria (Pla 1993)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/ca4e5869-0a76-4249-aacd-50c5059ea407,Escola d'Enginyeria Agroalimentària i de Biosistemes de Barcelona,"E. T. Agrícola, especialitat en Hortofructicultura i Jardineria (Pla 1993)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6288cdf4-b7dd-4c09-ad92-19b1dae27751,Escola d'Enginyeria Agroalimentària i de Biosistemes de Barcelona,Grau en Enginyeria Agroambiental i del Paisatge (Pla 2009),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/14a248e2-e213-49cc-ab50-9b28415de703,Escola d'Enginyeria Agroalimentària i de Biosistemes de Barcelona,Grau en Enginyeria Agroambiental i del Paisatge (Pla 2009),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/bed9f687-8e57-441d-8e1b-fe624d4037e2,Escola d'Enginyeria Agroalimentària i de Biosistemes de Barcelona,Grau en Enginyeria Alimentària (Pla 2009),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/344b01e1-3738-406d-9a67-94555d714716,Escola d'Enginyeria de Barcelona Est,"E. T.  Industrial, especialitat en Electrònica Industrial (Pla 2002)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/40faf204-fa15-4a4f-ad50-82222519fe65,Escola d'Enginyeria de Barcelona Est,"E. T.  Industrial, especialitat en Electrònica Industrial (Pla 2002)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/b90df99d-4ee2-45d9-9f02-4f0c7e314789,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria Biomèdica (Pla 2009),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/b90df99d-4ee2-45d9-9f02-4f0c7e314789
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/b90df99d-4ee2-45d9-9f02-4f0c7e314789"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/c34e1ec0-1453-4a69-bfdd-9481e9679131,Escola d'Enginyeria de Barcelona Est,"E. T. Industrial, especialitat en Mecànica (Pla 2002)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6df5486a-cd68-4520-a2ec-ed8104b43200,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria Biomèdica (Pla 2009),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/c9122454-78a7-4fd7-82e8-ed4c6430b931,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria de l'Energia + Grau en Enginyeria Elèctrica (Pla 2020),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/c9122454-78a7-4fd7-82e8-ed4c6430b931"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/11a005d6-351c-4b99-aaf0-e295ad7224f9,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria de l'Energia + Grau en Enginyeria Elèctrica (Pla 2020),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/11a005d6-351c-4b99-aaf0-e295ad7224f9"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/d24229de-23cc-4a09-be69-b19da4d6ef85,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria de l'Energia + Grau en Enginyeria Elèctrica (Pla 2020),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/11a005d6-351c-4b99-aaf0-e295ad7224f9,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria de l'Energia + Grau en Enginyeria Elèctrica (Pla 2020),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/11a005d6-351c-4b99-aaf0-e295ad7224f9"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/99f428bf-f4a4-4cdd-89dd-068edbb1b7d6,Escola d'Enginyeria de Barcelona Est,"E. T. Industrial, especialitat en Química Industrial (Pla 2002)","load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/99f428bf-f4a4-4cdd-89dd-068edbb1b7d6
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/99f428bf-f4a4-4cdd-89dd-068edbb1b7d6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/0c4ade76-e3c4-4dcd-a8b0-47e76cd5ee1b,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria Biomèdica + Grau en Enginyeria Electrònica Industrial i Automàtica (Pla 2020),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/0c4ade76-e3c4-4dcd-a8b0-47e76cd5ee1b
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/0c4ade76-e3c4-4dcd-a8b0-47e76cd5ee1b"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/af0a284a-fb9b-4d9a-aa1b-708ed353f996,Escola Politècnica Superior d'Edificació de Barcelona,Arquitectura Tècnica (Pla 1996),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/af0a284a-fb9b-4d9a-aa1b-708ed353f996
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/af0a284a-fb9b-4d9a-aa1b-708ed353f996"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/222067e7-643e-4392-b95c-c8821039e2fe,Escola d'Enginyeria de Barcelona Est,Grau en Enginyeria de l'Energia + Grau en Enginyeria Química (Pla 2021),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/4eb4e392-9cdc-4d7a-83b3-2c2a00ea63d4,Escola Politècnica Superior d'Edificació de Barcelona,Arquitectura Tècnica (Pla 1996),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/4eb4e392-9cdc-4d7a-83b3-2c2a00ea63d4,Escola Politècnica Superior d'Edificació de Barcelona,Arquitectura Tècnica (Pla 1996),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/afdb1434-fe59-4acb-8d74-9d0abff73e23,Escola Politècnica Superior d'Edificació de Barcelona,Grau en Arquitectura Tècnica i Edificació (Pla 2019),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/afdb1434-fe59-4acb-8d74-9d0abff73e23"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/1594baef-f91c-4f03-bb36-f9c887942943,Escola Politècnica Superior d'Edificació de Barcelona,Grau en Ciències i Tecnologies de l'Edificació (Pla 2009),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/1594baef-f91c-4f03-bb36-f9c887942943"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/5952d74e-e7b2-4b07-9b82-26c093beccf9,Escola Politècnica Superior d'Edificació de Barcelona,Grau en Enginyeria d'Edificació,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/8e02821a-27b0-4b68-89a5-79a177ff338a,Escola Politècnica Superior d'Edificació de Barcelona,Arquitectura Tècnica (pla 1981),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/8e02821a-27b0-4b68-89a5-79a177ff338a"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/d600efa5-8ded-43c0-8612-85f9a70921b6,Escola Politècnica Superior d'Edificació de Barcelona,E. T. de Topografia (Pla 1997),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/d600efa5-8ded-43c0-8612-85f9a70921b6
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/d600efa5-8ded-43c0-8612-85f9a70921b6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/892e0a71-83c6-41b5-bc1e-18d33b075c6d,Escola Politècnica Superior d'Edificació de Barcelona,Arquitectura Tècnica (pla 1981),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/892e0a71-83c6-41b5-bc1e-18d33b075c6d"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/84a6dd1a-4603-4f2b-8440-e0048a2253bf,Escola Politècnica Superior d'Edificació de Barcelona,Arquitectura Tècnica (Pla 1996),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/7b99ae7b-051c-4958-bab5-20cf3b4fdb9b,Escola Politècnica Superior d'Edificació de Barcelona,Arquitectura Tècnica (Pla 1996),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/7b99ae7b-051c-4958-bab5-20cf3b4fdb9b"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/4fb70da6-995a-4157-94d6-780863646d21,Escola Politècnica Superior d'Edificació de Barcelona,Grau en Arquitectura Tècnica i Edificació (Pla 2015),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/71cf1f92-2a31-4e25-8cf6-144ae0d9a234,Escola Politècnica Superior d'Edificació de Barcelona,Grau en Ciències i Tecnologies de l'Edificació (Pla 2009),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/71cf1f92-2a31-4e25-8cf6-144ae0d9a234"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/2344c9ba-24d0-417f-8594-fd86b60bb901,Escola Politècnica Superior d'Edificació de Barcelona,Grau en Ciències i Tecnologies de l'Edificació (Pla 2009),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/2344c9ba-24d0-417f-8594-fd86b60bb901"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/ef78f86a-1b9e-4334-b5d5-665453651211,Escola Politècnica Superior d'Enginyeria de Manresa,"E. T.  de Telecomunicació, especialitat en Sistemes Electrònics (Pla 2002)","load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/ef78f86a-1b9e-4334-b5d5-665453651211"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/9f4892fe-456a-42c1-9a0d-81edd102d65f,Escola Politècnica Superior d'Enginyeria de Manresa,Grau en Enginyeria d'Automoció (Pla 2017),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/9f4892fe-456a-42c1-9a0d-81edd102d65f"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/fdf60d55-9abd-4943-a4e9-a3c13b9bba1c,Escola Politècnica Superior d'Enginyeria de Manresa,Grau en Enginyeria d'Automoció (Pla 2017),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/10760cea-fac1-415e-887d-70043a3ecc7c,Escola Politècnica Superior d'Enginyeria de Manresa,Grau en Enginyeria de Sistemes TIC (Pla 2010),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/a8a1ed97-d948-4f3d-acd5-f5fc8f728a10,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,Grau en Enginyeria de Sistemes Electrònics (Pla 2010),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/a8a1ed97-d948-4f3d-acd5-f5fc8f728a10
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/a8a1ed97-d948-4f3d-acd5-f5fc8f728a10"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/188c3abb-c7aa-4227-81bd-0cfd8666e8a2,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,"E. T. de Telecomunicació, especialitat en Sistemes Electrònics (Pla 1995)","load: Page.goto: Navigation to ""https://upcommons.upc.edu/entities/publication/188c3abb-c7aa-4227-81bd-0cfd8666e8a2"" is interrupted by another navigation to ""chrome-error://chromewebdata/""
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/188c3abb-c7aa-4227-81bd-0cfd8666e8a2"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/537fc682-3c50-42be-b289-0ee0fdd98523,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,"E. T. de Telecomunicació, especialitat en Sistemes Electrònics (Pla 1995)","load: Page.goto: Navigation to ""https://upcommons.upc.edu/entities/publication/537fc682-3c50-42be-b289-0ee0fdd98523"" is interrupted by another navigation to ""https://upcommons.upc.edu/entities/publication/188c3abb-c7aa-4227-81bd-0cfd8666e8a2""
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/537fc682-3c50-42be-b289-0ee0fdd98523"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/54f6b9fe-ebb1-446b-80bf-6ce0aaff7dd8,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,Grau en Enginyeria de Sistemes Electrònics (Pla 2010),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/4dc9734d-b823-476d-8c97-2fb36efd9399,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,"E. T. Industrial, especialitat en Electricitat (Pla 1995)","load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/4dc9734d-b823-476d-8c97-2fb36efd9399
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/4dc9734d-b823-476d-8c97-2fb36efd9399"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/b54ffa2d-e606-45aa-a4bd-cbaddd423bae,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,E. T. en Informàtica de Gestió (Pla 1992),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6159f7d4-9395-468c-8599-f10d79eb534f,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,"E. T. Industrial, especialitat en Mecànica (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/9a89e314-2225-4ce8-9182-f4e80b1672a4,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,"E. T. Industrial, especialitat en Mecànica (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/8d0b52fa-9f05-4770-9e4f-1944fac801dd,Escola Politècnica Superior d'Enginyeria de Vilanova i la Geltrú,Enginyeria d'Automàtica i Electrónica Industrial (Pla 2003),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/81c0c4fa-a74e-4721-9981-b71d57b65725,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. de Telecomunicació, especialitat en So i Imatge (Pla 2001)","load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/81c0c4fa-a74e-4721-9981-b71d57b65725
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/81c0c4fa-a74e-4721-9981-b71d57b65725"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/53631e5d-c895-4418-97b5-4d7ee23b0191,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. de Telecomunicació, especialitat en So i Imatge (Pla 2001)","load: Page.goto: Navigation to ""https://upcommons.upc.edu/entities/publication/53631e5d-c895-4418-97b5-4d7ee23b0191"" is interrupted by another navigation to ""chrome-error://chromewebdata/""
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/53631e5d-c895-4418-97b5-4d7ee23b0191"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/60855e88-13cd-4e14-8cc0-8fb3ec46dfe6,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Electricitat (Pla 2004)","load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/60855e88-13cd-4e14-8cc0-8fb3ec46dfe6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/f28bf734-d89d-4c3f-941f-352477b5537d,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Electrònica Industrial (Pla 2004)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/32602c64-d34e-4a7f-a953-f042a10b418d,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Electrònica Industrial (Pla 2004)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/ed152e2d-068e-485f-b21f-22d6a1b496a8,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Electrònica Industrial (Pla 2004)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/8afd066e-2ad2-4be1-ae97-e1f466acbe57,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Electrònica Industrial (Pla 2004)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/35f68a51-9937-45c3-9dc1-e0f77a96539a,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Mecànica","load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/35f68a51-9937-45c3-9dc1-e0f77a96539a"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/41ac4d78-be6f-43a5-bf8e-ad5d5e2dd9f6,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Electrònica Industrial (Pla 1993)","load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/41ac4d78-be6f-43a5-bf8e-ad5d5e2dd9f6
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/41ac4d78-be6f-43a5-bf8e-ad5d5e2dd9f6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/444893bb-5d14-443e-9d2c-e1bb16fda197,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa",Enginyeria d'Automàtica i Electrònica Industrial (Pla 2004),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/444893bb-5d14-443e-9d2c-e1bb16fda197"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/e4469318-4b47-4c12-8d14-865ba8b6764f,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa",Enginyeria d'Automàtica i Electrònica Industrial (Pla 2004),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/a8df2f8d-b04a-4bea-9525-1a95b6b67ae1,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","Diploma Sènior Universitari en Ciència, Tecnologia i Societat (Pla 2018)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/f28bf734-d89d-4c3f-941f-352477b5537d,"Escola Superior d'Enginyeries Industrial, Aeroespacial i Audiovisual de Terrassa","E. T. Industrial, especialitat en Electrònica Industrial (Pla 2004)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/1ed750d5-c267-4f89-8dca-3fdf8c6f8726,Escola Tècnica Superior d'Arquitectura del Vallès,Projectes de beques de col·laboració: Iniciació a la recerca,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/1ed750d5-c267-4f89-8dca-3fdf8c6f8726"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/a2b65d0f-a3cf-4062-8050-d6c5c3790cb6,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Enginyeria Geològica (Pla 2000),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/a2b65d0f-a3cf-4062-8050-d6c5c3790cb6
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/a2b65d0f-a3cf-4062-8050-d6c5c3790cb6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/89176f91-2d97-4544-9c43-4638434b6772,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Ciències i Tecnologies del Mar (Pla 2018),"load: Page.goto: Navigation to ""https://upcommons.upc.edu/entities/publication/89176f91-2d97-4544-9c43-4638434b6772"" is interrupted by another navigation to ""chrome-error://chromewebdata/""
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/89176f91-2d97-4544-9c43-4638434b6772"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/a2b65d0f-a3cf-4062-8050-d6c5c3790cb6,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Enginyeria Geològica (Pla 2000),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/a2b65d0f-a3cf-4062-8050-d6c5c3790cb6
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/a2b65d0f-a3cf-4062-8050-d6c5c3790cb6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/86eae605-ea09-434a-8ab7-d21cf521b5a6,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","Enginyeria de Camins, Canals i Ports (Pla 1995)","load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/86eae605-ea09-434a-8ab7-d21cf521b5a6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/340e87de-3722-4930-ae0b-0edf6535e518,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","Enginyeria de Camins, Canals i Ports (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/26aa45ef-bc87-4709-a759-39286bd50e97,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Ciències i Tecnologies del Mar (Pla 2018),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/26aa45ef-bc87-4709-a759-39286bd50e97"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/19fc797f-f325-44d8-b365-73741ecd274d,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Enginyeria Ambiental (Pla 2020),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/19fc797f-f325-44d8-b365-73741ecd274d"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/4c57ceca-8828-41a2-8c1d-92edc9abdd6a,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Enginyeria Civil (Pla 2020),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/4c57ceca-8828-41a2-8c1d-92edc9abdd6a"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/6c15ffd7-1840-4eeb-a14f-34908be7b027,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","E. T. d’Obres Públiques, especialitat en Construccions Civils, en Hidrologia i en Transports i Serveis Urbans (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6c15ffd7-1840-4eeb-a14f-34908be7b027,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","E. T. d’Obres Públiques, especialitat en Construccions Civils, en Hidrologia i en Transports i Serveis Urbans (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/f7877030-c77e-4cf0-be83-5b12afbe6a1e,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","E. T. d’Obres Públiques, especialitat en Construccions Civils, en Hidrologia i en Transports i Serveis Urbans (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/4ad7ed29-dc74-4892-afe0-759d4df02c10,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","E. T. d’Obres Públiques, especialitat en Construccions Civils, en Hidrologia i en Transports i Serveis Urbans (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/941a495d-65f0-4f3f-b6b5-5a16bf2915ab,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","E. T. d’Obres Públiques, especialitat en Construccions Civils, en Hidrologia i en Transports i Serveis Urbans (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/1719af27-fdc9-4a4f-94ac-e1bf796b400f,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona","E. T. d’Obres Públiques, especialitat en Construccions Civils, en Hidrologia i en Transports i Serveis Urbans (Pla 1995)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/e7bd5f37-7bc2-4eab-8528-9fcb2f1b21b2,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Ciències i Tecnologies del Mar (Pla 2018),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/e7bd5f37-7bc2-4eab-8528-9fcb2f1b21b2"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/019e74a7-be35-489a-b2a6-abab797e07ee,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Ciències i Tecnologies del Mar (Pla 2018),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/019e74a7-be35-489a-b2a6-abab797e07ee"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/866fed2e-4590-4a59-84b4-63f39fd5d001,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Ciències i Tecnologies del Mar (Pla 2018),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/866fed2e-4590-4a59-84b4-63f39fd5d001"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/a3a96c59-fd66-4bdb-b324-1c2e43f1fac5,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Enginyeria Civil (pla 2010),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/a3a96c59-fd66-4bdb-b324-1c2e43f1fac5"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/061d088c-6d35-4d43-b965-b2ab283f032d,"Escola Tècnica Superior d'Enginyeria de Camins, Canals i Ports de Barcelona",Grau en Enginyeria Civil (Pla 2017),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6dabb0f7-4c27-447e-acbf-f0c9ee520f65,Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona,Grau en Enginyeria de Sistemes Audioviduals (Pla 2009),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/09586670-0b77-47a8-8172-7dd45444bce3,Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona,Grau en Enginyeria de Sistemes de Telecomunicació (Pla 2010),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/09586670-0b77-47a8-8172-7dd45444bce3,Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona,Grau en Enginyeria de Sistemes de Telecomunicació (Pla 2010),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/aebbef98-3a3c-4e6b-ba93-96f99ee1bcb4,Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona,Grau en Enginyeria de Sistemes de Telecomunicació (Pla 2010),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/458ad6a3-1c76-4e9d-85f2-7d33158f0f05,Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona,Grau en Enginyeria de Sistemes de Telecomunicació (Pla 2010),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6721844f-8319-4f53-b34d-194ed51c48d2,Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona,Grau en Enginyeria de Sistemes Electrònics (Pla 2009),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/6721844f-8319-4f53-b34d-194ed51c48d2"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/32d85ec5-a4a1-457b-9994-f3c3c821188f,Escola Tècnica Superior d'Enginyeria de Telecomunicació de Barcelona,Grau en Enginyeria Física (Pla 2011),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/e05782b7-c08d-4a3a-81cf-8a4a000ae9ea,Escola Tècnica Superior d'Enginyeria Industrial de Barcelona,Enginyeria Industrial (Pla 1994),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/893c1276-7554-4863-a6c5-5bb46f6ae388,Escola Tècnica Superior d'Enginyeria Industrial de Barcelona,Enginyeria de Materials (Pla 2003),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/893c1276-7554-4863-a6c5-5bb46f6ae388
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/893c1276-7554-4863-a6c5-5bb46f6ae388"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/c841d4df-7064-4016-95f9-9b937d06bb3c,Escola Tècnica Superior d'Enginyeria Industrial de Barcelona,Enginyeria Química (Pla 2000),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/c841d4df-7064-4016-95f9-9b937d06bb3c
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/c841d4df-7064-4016-95f9-9b937d06bb3c"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/0fe1b727-2b36-4c65-a048-8e82114c2ec1,Escola Tècnica Superior d'Enginyeria Industrial de Barcelona,Enginyeria en Organització Industrial (Pla 2000),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/0fe1b727-2b36-4c65-a048-8e82114c2ec1"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/5becb8cb-0d18-4221-86fd-882bf8404243,Escola Tècnica Superior d'Enginyeria Industrial de Barcelona,Enginyeria en Organització Industrial (Pla 2000),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/5becb8cb-0d18-4221-86fd-882bf8404243"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/a7699e0c-bd5c-4aeb-b4bb-d9665140bcdf,Escola Tècnica Superior d'Enginyeria Industrial de Barcelona,Enginyeria Industrial (Pla 1994),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/350085c6-4632-4f89-841d-a986b7deb784,Escola Universitària Politècnica de Mataró,"E. T. en Telecomunicacions, especialitat Telemàtica","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/73583719-6166-48bb-a1d8-12eb8f95cbf3,Escola Universitària Politècnica de Mataró,"E. T. Industrial, especialitat Electrònica","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/12d88673-e892-4534-87d7-adcdb72c4c9b,Escola Universitària Politècnica de Mataró,Grau en Enginyeria Electrònica i Automàtica,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/3a7e08a8-eaa8-406c-8524-bca2359f666f,Escola Universitària Politècnica de Mataró,Grau en Enginyeria Mecànica,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/aba7220f-40d0-482e-aa3a-82f6ae157fc2,Facultat d'Informàtica de Barcelona,E. T. d'Informàtica de Sistemes (Pla 2003),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/bc5c1c32-2f01-468c-b983-2f1ae8ab9b02,Facultat d'Informàtica de Barcelona,Grau en Enginyeria Informàtica (Pla 2010),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/bc5c1c32-2f01-468c-b983-2f1ae8ab9b02"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/802f8456-91fb-4a17-900b-96554ffaddd3,Facultat de Matemàtiques i Estadística,Grau en Economia - Estadística,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/2b46030d-39bd-4041-8736-4d54c2479faf,Facultat de Matemàtiques i Estadística,Grau en Economia - Estadística,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/637e883e-5559-478e-b284-6f843a572ff4,Facultat de Matemàtiques i Estadística,Grau en Economia - Estadística,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/893f7bf3-dd57-4906-869e-a49617566569,Facultat de Matemàtiques i Estadística,Grau en Economia - Estadística,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/47866a56-7e3c-4108-9dd3-5900dde9ec3f,Facultat de Matemàtiques i Estadística,Llicenciatura de Ciències i Tècniques Estadístiques (Pla 1999),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/47866a56-7e3c-4108-9dd3-5900dde9ec3f
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/47866a56-7e3c-4108-9dd3-5900dde9ec3f"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/08888253-47f5-4633-b88a-aeb58ad3748f,Facultat de Matemàtiques i Estadística,Llicenciatura de Ciències i Tècniques Estadístiques (Pla 1999),"load: Page.goto: Navigation to ""https://upcommons.upc.edu/entities/publication/08888253-47f5-4633-b88a-aeb58ad3748f"" is interrupted by another navigation to ""chrome-error://chromewebdata/""
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/08888253-47f5-4633-b88a-aeb58ad3748f"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/4b954349-0d77-4645-8af2-1e0c574cfaf1,Facultat de Nàutica de Barcelona,Grau en Enginyeria Nàutica i Transport Marítim (Pla 2010),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/4b954349-0d77-4645-8af2-1e0c574cfaf1
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/4b954349-0d77-4645-8af2-1e0c574cfaf1"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/ea06a5f9-2e6e-481e-8f5d-54cef22a75be,Facultat de Nàutica de Barcelona,Grau en Enginyeria Nàutica i Transport Marítim (Pla 2010),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/33230bd8-2080-4957-840f-0b129d22f9ee,Fundació Politècnica de Catalunya. Centre de Ia Imatge i la Tecnologia Multimèdia,Grau en Disseny i Desenvolupament de Videojocs - Barcelona (Pla 2014),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/59a148cd-82d8-4505-a2a6-1c4a39f6d2e9,Facultat de Nàutica de Barcelona,Diplomatura de Navegació Marítima (Pla 2000),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6e50640d-07dd-43b1-bb2c-6d7b54ebb5fa,Fundació Politècnica de Catalunya. Centre de Ia Imatge i la Tecnologia Multimèdia,Grau en Disseny i Desenvolupament de Videojocs - Barcelona (Pla 2014),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/76f7c059-e1cc-4f91-bca0-427e0e026f5e,Fundació Politècnica de Catalunya. Centre de Ia Imatge i la Tecnologia Multimèdia,"Grau en Disseny, Animació i Art Digital (Pla 2017)","load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/2479d26c-105e-44ba-b317-25e4b2b6a95e,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/b414fdda-4975-440d-9484-fc059cb0c441,Màsters oficials,Master in Computing (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/e6c1b650-9c0f-4704-903f-d5bd1c079ac6,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/3b4ce6f6-b0c0-4df0-9213-2db7d06bba96,Màsters oficials,Master in Coastal and Marine Engineering and Management (CoMEM),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/9b61b25b-a7fd-4961-a037-2ef4e150e68d,Màsters oficials,Master in Coastal and Marine Engineering and Management (CoMEM),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/9b9ef915-8a55-4190-a176-1b1582d72063,Màsters oficials,Advanced Masters in Structural Analysis of Monuments and Historical Constructions (SAMHC),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/9b9ef915-8a55-4190-a176-1b1582d72063,Màsters oficials,Advanced Masters in Structural Analysis of Monuments and Historical Constructions (SAMHC),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/ab0a01cf-c916-4d3d-a2a6-1ebb1aed6668,Màsters oficials,Advanced Masters in Structural Analysis of Monuments and Historical Constructions (SAMHC),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/b414fdda-4975-440d-9484-fc059cb0c441,Màsters oficials,Master in Computing (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/1a590c95-fe01-4041-a7d0-6dc7748fbfd2,Màsters oficials,Master in Computing (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/66ae8ab6-109b-4b54-8374-5e674503ed33,Màsters oficials,Master of Science in Computational Mechanics,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/a8cdd769-517c-406f-a9ea-13431f608395,Màsters oficials,Master of Science in Advanced Mathematics and Mathematical Engineering (MAMME),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/98bd02ae-7ce3-4b45-95d4-5c45cc1f5d52,Màsters oficials,Advanced Masters in Structural Analysis of Monuments and Historical Constructions (SAMHC),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/c174c341-c6dc-40a6-abe5-b68441bf76ee,Màsters oficials,Master of Science in Advanced Mathematics and Mathematical Engineering (MAMME),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/c174c341-c6dc-40a6-abe5-b68441bf76ee
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/c174c341-c6dc-40a6-abe5-b68441bf76ee"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/ab31d244-1f90-41e2-a7d0-8d0eca84b29f,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/ab31d244-1f90-41e2-a7d0-8d0eca84b29f"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/09f23fda-985f-41c7-b244-ef6c04809869,Màsters oficials,Màster en Intervenció Sostenible en el Medi Construït (MISMeC),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/09f23fda-985f-41c7-b244-ef6c04809869,Màsters oficials,Màster en Intervenció Sostenible en el Medi Construït (MISMeC),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/09f23fda-985f-41c7-b244-ef6c04809869"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/419cb51f-7753-4687-a196-07eb20835096,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/419cb51f-7753-4687-a196-07eb20835096"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/e6c1b650-9c0f-4704-903f-d5bd1c079ac6,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/e6c1b650-9c0f-4704-903f-d5bd1c079ac6"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/ab31d244-1f90-41e2-a7d0-8d0eca84b29f,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/ab31d244-1f90-41e2-a7d0-8d0eca84b29f"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/419cb51f-7753-4687-a196-07eb20835096,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/8ce558e1-80a7-4be5-98de-cb653642bd5f,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/8ce558e1-80a7-4be5-98de-cb653642bd5f"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/b60a995f-c67f-4e6c-9132-bfcc79dcc581,Màsters oficials,Master of Science in Advanced Mathematics and Mathematical Engineering (MAMME),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/b60a995f-c67f-4e6c-9132-bfcc79dcc581
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/b60a995f-c67f-4e6c-9132-bfcc79dcc581"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/88de1508-a4cb-43ed-8159-56d2a801c95c,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/38f31ad2-6436-4a91-9c4b-630f5263005f,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/093df21b-6e94-4798-b724-563eed632933,Màsters oficials,Master in Innovation and Research in Informatics - MIRI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/0d1db3e0-dba6-4411-86c1-8ea207a08b27,Màsters oficials,Master in Coastal and Marine Engineering and Management (CoMEM),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/0d1db3e0-dba6-4411-86c1-8ea207a08b27"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/88de1508-a4cb-43ed-8159-56d2a801c95c,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/91ee9071-ff19-49f2-8f5f-e058e30b8ffe,Màsters oficials,Master in Innovation and Research in Informatics - MIRI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/fb29f1a2-b9b4-43a4-ac09-1b6d08f5de72,Màsters oficials,Master in Computing (Pla 2006),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/fb29f1a2-b9b4-43a4-ac09-1b6d08f5de72"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/23fd4baa-4a9f-44ed-8bc9-892514a785d6,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/2fc71b57-5f66-4b44-908d-ac8e88006e9e,Màsters oficials,Màster en Intervenció Sostenible en el Medi Construït (MISMeC),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/2fc71b57-5f66-4b44-908d-ac8e88006e9e"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/2c861758-12ff-476a-a4b5-82caa972f3ef"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/28984111-2a9e-46f0-8d0b-3972e50ff065,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/28984111-2a9e-46f0-8d0b-3972e50ff065"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/183ea16c-1673-44c5-bdd3-98720800200f,Màsters oficials,Master in Computing (Pla 2006),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/183ea16c-1673-44c5-bdd3-98720800200f
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/183ea16c-1673-44c5-bdd3-98720800200f"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/c88c6f51-c638-47af-8647-7e112f859483,Màsters oficials,Master in Computing (Pla 2006),"load: Page.goto: Navigation to ""https://upcommons.upc.edu/entities/publication/c88c6f51-c638-47af-8647-7e112f859483"" is interrupted by another navigation to ""chrome-error://chromewebdata/""
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/c88c6f51-c638-47af-8647-7e112f859483"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/b414fdda-4975-440d-9484-fc059cb0c441,Màsters oficials,Master in Computing (Pla 2006),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/b414fdda-4975-440d-9484-fc059cb0c441"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/fb29f1a2-b9b4-43a4-ac09-1b6d08f5de72,Màsters oficials,Master in Computing (Pla 2006),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/fb29f1a2-b9b4-43a4-ac09-1b6d08f5de72"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/4114611c-37dd-4334-b336-544b38717259,Màsters oficials,Master in Coastal and Marine Engineering and Management (CoMEM),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/71a09127-0283-4ffd-a392-ed80d850043e,Màsters oficials,Master in Computing (Pla 2006),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/71a09127-0283-4ffd-a392-ed80d850043e"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/4380c8e6-82e4-4d21-9337-8d082021c3cf,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/4380c8e6-82e4-4d21-9337-8d082021c3cf"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/531c9109-b072-4290-ba79-4288673f8815,Màsters oficials,Master in Innovation and Research in Informatics - MIRI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab,Màsters oficials,Master in Artificial Intelligence - MAI,"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/18b22143-f790-4a8a-b52c-da0d209bb1ab"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/22141d28-97ba-4ece-8121-a730bf1e22f3,Màsters oficials,Master of Science in Computational Mechanics,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/d548b4d2-d10a-4741-9f46-593d2afdea13,Màsters oficials,Master in Information Technology - MTI (Pla 2006),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/f0a8e8e9-fe14-43b6-9c94-696f06b2dafc,Màsters oficials,Master in Innovation and Research in Informatics - MIRI,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/b60a995f-c67f-4e6c-9132-bfcc79dcc581,Màsters oficials,Master of Science in Advanced Mathematics and Mathematical Engineering (MAMME),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/6cb53b02-881f-4582-a76b-055f21485a71,Postgraus i Màsters professionals,Màster en Planificació i Direcció de la Mobilitat,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/bf2fc792-c8ba-471e-b2e5-21bd14c0447b,Postgraus i Màsters professionals,Màster en Producció Automatitzada i Robòtica,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/ba50ee63-7b6a-4ef8-9dd0-5b7415f337fc,Postgraus i Màsters professionals,Màster en Planificació Urbana i Sostenibilitat,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/c3df573e-3a68-45aa-9914-803e6b744ca7,Postgraus i Màsters professionals,Màster en Desenvolupament Urbà i Territorial,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/159103af-8aa0-49cb-a643-fc764b2eb915,Postgraus i Màsters professionals,Màster en Dret i Negoci Marítim i Gestió Portuària (Shipping Business),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/159103af-8aa0-49cb-a643-fc764b2eb915"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/5bcd066a-a752-4cd3-8708-a7653a85b270,Postgraus i Màsters professionals,Màster en Dret i Negoci Marítim i Gestió Portuària (Shipping Business),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/dcd9003e-b67a-499a-a62e-69a321b76a4a,Postgraus i Màsters professionals,Máster en Energia para el Desarrollo Sostenible,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/88f39176-c3b7-4bef-8f3c-ec4275767476,Postgraus i Màsters professionals,Máster en Energia para el Desarrollo Sostenible,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/fae196e6-ca70-4e14-8a0c-dbd35f39fa91,Postgraus i Màsters professionals,Máster en Energia para el Desarrollo Sostenible,"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/1bf75c91-de5d-405d-8e8e-a03858386baa,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (ESEIAAT),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/1bf75c91-de5d-405d-8e8e-a03858386baa
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/1bf75c91-de5d-405d-8e8e-a03858386baa"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/563f9bb2-06c8-4c0e-a91d-9e0698ecf5e1,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (EPSEVG),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/563f9bb2-06c8-4c0e-a91d-9e0698ecf5e1"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/315bff7a-5b91-49ed-aa3e-1bdefbe7ea05,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (EPSEVG),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/315bff7a-5b91-49ed-aa3e-1bdefbe7ea05"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/4842fb29-360d-48a3-872b-7dedc4df735e,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (EPSEVG),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/4842fb29-360d-48a3-872b-7dedc4df735e"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/491b9480-2312-4017-afe1-7098d195180c,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (EEBE),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
+https://upcommons.upc.edu/entities/publication/553ba7d7-f070-478c-96dd-6d0481d7c391,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (ETSEIB),"load: Page.goto: net::ERR_CONNECTION_RESET at https://upcommons.upc.edu/entities/publication/553ba7d7-f070-478c-96dd-6d0481d7c391
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/553ba7d7-f070-478c-96dd-6d0481d7c391"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/f3475c61-0102-44b6-b95c-d3d32ca16da4,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (ETSETB),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/f3475c61-0102-44b6-b95c-d3d32ca16da4"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/9a054141-72a7-4677-88fd-d91647b43a07,Programes de Mobilitat Internacional,Programes de mobilitat 'outgoing' (EETAC),"load: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to ""https://upcommons.upc.edu/entities/publication/9a054141-72a7-4677-88fd-d91647b43a07"", waiting until ""load""
+"
+https://upcommons.upc.edu/entities/publication/df905fd4-1291-4395-8e49-eb335c226daf,Programes de Mobilitat Internacional,Programes de mobilitat 'incoming' (ETSETB),"load: Page.wait_for_selector: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator(""#main-content ds-publication"") to be visible
+"
